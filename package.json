@@ -6,7 +6,7 @@
     "android": "react-native run-android",
     "ios": "react-native run-ios",
     "ios12": "react-native run-ios --simulator='iPhone 12 Pro'",
-    "start": "react-native start",
+    "start": "node init && react-native start",
     "test": "jest",
     "lint": "eslint .",
     "clean-android": "cd android && ./gradlew clean && cd ..",
@@ -52,5 +52,8 @@
   },
   "jest": {
     "preset": "react-native"
+  },
+  "overrides": {
+    "on-headers@1.0.2": "1.1.0"
   }
 }

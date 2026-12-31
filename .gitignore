@@ -5,9 +5,6 @@
 # env
 #
 # Not store the env text in the git repo.
-.env
-.env.development
-.env.production
 
 # Xcode
 #
@@ -67,3 +64,4 @@ buck-out/
 /ios/Pods/
 /env.development
 /env.production
+config.bat
